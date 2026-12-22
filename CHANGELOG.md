@@ -1,0 +1,57 @@
+# Historial de cambios
+
+Todas las versiones publicadas de Órbita Cero. Cada una tiene su release en GitHub con estas mismas notas.
+
+## [1.4.0] - 2026-12-22
+
+### Nuevo
+- Planeta animado en el menú: una esfera en pixel art que gira, con océanos, continentes, nubes y luces de ciudades.
+- Pantalla de carga web en pixel art, con la nave avanzando según el porcentaje de descarga. Continúa en el menú sin cortes.
+
+### Corregido
+- Si falla la descarga en la web, ahora aparece un aviso claro. Antes la carga se quedaba detenida para siempre.
+
+## [1.3.1] - 2026-12-22
+
+### Corregido
+- El panel de fin de partida ya no se sale de la pantalla cuando tienes muchas mejoras: un ícono por módulo, con su nivel, en varias filas.
+- El título del panel de retirada ahora cabe en pantalla.
+
+## [1.3.0] - 2026-12-22
+
+### Nuevo
+- Pantalla completa en teléfonos altos, sin franjas negras y con margen para la cámara frontal.
+- Fondos nuevos para cada ruta y para los jefes, con desplazamiento en dos capas y estelas de velocidad.
+- Cámara lenta al soltar el dedo, para pensar antes de seguir. Se puede desactivar en Ajustes.
+
+### Mejorado
+- Textos nítidos en toda la interfaz, alineados a la grilla de la fuente pixel.
+- Rendimiento web: de unos 40 a 60 fps en las oleadas con más acción.
+
+### Corregido
+- Las barras de vida del jefe y de carga del súper se dibujan con su alto real.
+
+## [1.2.0] - 2026-12-21
+
+### Corregido
+- El juego ya tiene permiso de internet en Android, necesario para buscar actualizaciones.
+- La barra de combo se muestra correctamente.
+
+## [1.1.0] - 2026-12-21
+
+### Nuevo
+- Actualizador para Android: el menú avisa cuando hay una versión nueva y permite descargarla.
+- Interfaz de partida renovada, con bandas compactas para puntaje, vida y combo.
+- Efectos visuales: explosiones compuestas, estelas, sombras, marcas de impacto y fogonazos de disparo.
+
+## [1.0.0] - 2026-12-19
+
+Primera versión completa del juego.
+
+### Nuevo
+- Oleadas en formación con cartas de módulos, evoluciones y tres rutas de riesgo.
+- Jefes con fase de furia al 50 % de vida, mini-jefes y enemigos élite.
+- Tres súper habilidades: Bomba de Pulso, Frenesí y Rayo Orbital.
+- Hangar con naves desbloqueables, banco de chatarra, misiones diarias y reto diario con semilla compartida.
+- Tutorial, ajustes de sonido y accesibilidad, y botón para compartir el resultado.
+- Música propia para las partidas y para los jefes.
