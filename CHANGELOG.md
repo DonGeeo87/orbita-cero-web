@@ -2,6 +2,15 @@
 
 Todas las versiones publicadas de Órbita Cero. Cada una tiene su release en GitHub con estas mismas notas.
 
+## [1.4.1] - 2026-12-22
+
+### Corregido
+- Con teclado, Esc y P ahora también cierran la pausa. Antes solo la abrían.
+- La barra de vida del jefe ya no bloquea los toques que caen encima.
+
+### Interno
+- El código principal de la partida se dividió en piezas más chicas, sin cambios en la forma de jugar.
+
 ## [1.4.0] - 2026-12-22
 
 ### Nuevo
