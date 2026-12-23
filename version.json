@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "code": 6,
+  "version": "1.4.1",
+  "code": 7,
   "url": "https://github.com/DonGeeo87/orbita-cero-web/releases/download/android-latest/orbita-cero.apk",
-  "notes": "Planeta animado en el menu.",
-  "sha256": "4201ac3e4654c534532552e12656a2564dc4a6ad7e12ef5270c3eb53a387a557",
-  "updated": "2026-12-22T22:35:18Z"
+  "notes": "Esc y P ahora cierran la pausa.",
+  "sha256": "0c935630d76ebbf72daa660c0508c29c86f458184918ebf4d77a41345a86f96a",
+  "updated": "2026-12-23T03:23:50Z"
 }
