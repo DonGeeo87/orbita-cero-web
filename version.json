@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "code": 7,
+  "version": "1.5.0",
+  "code": 8,
   "url": "https://github.com/DonGeeo87/orbita-cero-web/releases/download/android-latest/orbita-cero.apk",
-  "notes": "Esc y P ahora cierran la pausa.",
-  "sha256": "0c935630d76ebbf72daa660c0508c29c86f458184918ebf4d77a41345a86f96a",
-  "updated": "2026-12-23T03:23:50Z"
+  "notes": "Enemigos y jefes con color, armas y ataques propios, oleadas nuevas y reto diario corregido.",
+  "sha256": "9c6763d435b35bcf0f312e85c347d20f34989bb26d1e2b2b7fca7757fd8d0f32",
+  "updated": "2026-12-25T17:42:51Z"
 }
