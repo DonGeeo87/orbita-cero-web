@@ -2,6 +2,26 @@
 
 Todas las versiones publicadas de Órbita Cero. Cada una tiene su release en GitHub con estas mismas notas.
 
+## [1.5.0] - 2026-12-25
+
+### Nuevo
+- Cada enemigo tiene color, silueta, tamaño y rol propios; antes casi todos eran rojos. El Aegis escuda a sus vecinos, el Portanaves lanza scouts, el Lancer marca su línea antes de embestir y el Raven se oculta y cruza en diagonal, entre otros.
+- Nueve balas enemigas nuevas: granadas que estallan en esquirlas, misiles que te siguen, cuchillas que se cruzan, ondas anchas, agujas veloces, estrellas en espiral y más.
+- Cada jefe tiene color, balas y un ataque propio: drones que te siguen (Portador), guadañas que se cierran sobre ti (Segador), cargas que estallan (Leviatán) y un riel que avisa su línea antes de disparar (Cañón Magna). Los mini-jefes usan esas balas en su propio color.
+- Seis formaciones con forma propia: arco, columnas, zigzag, flecha, pinza y un círculo que gira.
+- Oleadas sorpresa: un convoy de cargueros con chatarra que escapan si no los derribas, y emboscadas por los costados.
+- El cartel de oleada explica cada rol la primera vez que aparece en la partida.
+
+### Mejorado
+- Cada partida combina enemigos distintos: antes, la misma oleada traía siempre las mismas naves.
+- Los enemigos nuevos llegan antes: el Dart en la oleada 2, el Lancer en la 4 y la Cañonera en la 6.
+- Más desafío: los enemigos comunes disparan más seguido y con balas más veloces, y la presión crece con cada oleada.
+- Las oleadas grandes llegan en dos escuadras, con más espacio para leer la pantalla.
+- El alto contraste mantiene la forma de cada bala.
+
+### Corregido
+- El reto diario ahora sí es igual para todos. Antes, elegir otra carta o rebarajar cambiaba las oleadas siguientes.
+- Reintentar el reto diario vuelve a jugar el reto. Antes empezaba una partida normal.
 ## [1.4.1] - 2026-12-22
 
 ### Corregido

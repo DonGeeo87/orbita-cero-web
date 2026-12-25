@@ -80,9 +80,36 @@ Completan la lista **Disparo dividido**, con más balas por disparo, y **Reparac
 
 Desde la oleada 3 aparecen niebla, minas, prisa y tormentas de asteroides. Desde la 13 llegan **de a dos**.
 
+## Conoce a tus enemigos
+
+Las oleadas llegan en seis formaciones y, a veces, son una sorpresa: un **convoy** cargado de chatarra o una **emboscada** por los costados.
+
+| Enemigo | Color | Qué hace | Arma |
+|---|---|---|---|
+| **Scout** | Verde | Se lanza sobre ti | Ninguna |
+| **Fighter** | Rojo | Dispara y se lanza | Balas dirigidas |
+| **Dart** | Amarillo | Te persigue | Ninguna |
+| **Bomber** | Naranja | Suelta una mina al lanzarse | Granadas que estallan en esquirlas |
+| **Lancer** | Rosa y blanco | Marca una línea y embiste por ella | Agujas veloces |
+| **Cañonera** | Gris | Aguanta en su puesto | Ráfagas rectas |
+| **Spinner** | Turquesa | Gira sin parar | Estrellas en espiral |
+| **Raven** | Violeta oscuro | Se oculta y cruza en diagonal | Cuchillas que se cruzan |
+| **Portanaves** | Violeta | Lanza scouts | Misiles que te siguen |
+| **Aegis** | Azul | Escuda a las naves cercanas: derríbalo primero | Ondas anchas y lentas |
+| **Nova** | Blanco y rosa | Estalla en balas al morir | Anillos de chispas que aceleran |
+
 ## Jefes en furia
 
 Hay un jefe cada cinco oleadas y ocho mini-jefes entre medio. Al bajar del 50 % de vida entran en **furia**.
+
+| Jefe | Balas | Ataque propio |
+|---|---|---|
+| **Portador** | Anillos de plasma rojos | Drones que te siguen un rato |
+| **Segador** | Colmillos verdes | Guadañas que salen abiertas y se cierran sobre ti |
+| **Leviatán** | Burbujas azules | Cargas que parpadean y estallan |
+| **Cañón Magna** | Espiral de cristales rosa | Riel: marca una línea y descarga |
+
+Los mini-jefes usan esas mismas balas en su propio color.
 
 <table align="center">
   <tr>
